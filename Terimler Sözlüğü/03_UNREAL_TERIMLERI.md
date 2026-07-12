@@ -1,0 +1,54 @@
+# Unreal Engine Terimleri
+
+- Actor: Level içine yerleştirilebilen veya runtime'da spawn edilebilen temel dünya nesnesi.
+- Actor Component: Bir Actor'a yeniden kullanılabilir davranış ekleyen, kendi transform'u olmayan bileşen.
+- Scene Component: Transform taşıyabilen ve component hiyerarşisine bağlanabilen bileşen.
+- UObject: Reflection, garbage collection ve serialization altyapısına katılabilen temel Unreal nesnesi.
+- UCLASS: Sınıfı Unreal Header Tool ve reflection sistemine tanıtan macro.
+- UPROPERTY: Alanı editor, Blueprint, serialization, replication veya garbage collection için tanıtan macro.
+- UFUNCTION: Fonksiyonu reflection, Blueprint, delegate veya ağ RPC sistemiyle ilişkilendiren macro.
+- GENERATED_BODY: Unreal Header Tool'un ürettiği sınıf kodu için gerekli macro.
+- CDO: Class Default Object; bir UClass'ın varsayılan değerlerini taşıyan özel nesne.
+- Blueprint: Görsel scripting, asset ve class türetme sistemi.
+- Blueprint Class: Bir C++ veya Blueprint taban sınıftan üretilen görsel sınıf varlığı.
+- Construction Script: Actor editörde oluşturulduğunda veya özellik değiştiğinde çalışan kurulum grafiği; ağır runtime mantığı için değildir.
+- Event Graph: Blueprint olay ve akış mantığının yazıldığı grafik.
+- BeginPlay: Actor oyun dünyasında çalışmaya başladığında çağrılan yaşam döngüsü olayı.
+- Tick: Etkinse frame bazlı çağrılan güncelleme; gereksiz her-frame işleminden kaçınılır.
+- Pawn: Controller tarafından possess edilebilen Actor.
+- Character: Capsule ve CharacterMovement gibi insan benzeri hareket altyapısı içeren Pawn.
+- Controller: Pawn'ı yöneten irade; PlayerController veya AIController olabilir.
+- Possess: Controller'ın bir Pawn'ın kontrolünü alması.
+- GameMode: Oyun kurallarını yöneten ve yalnız server'da bulunan sınıf.
+- GameState: Herkese görünmesi gereken maç durumunu server ve client'larda replike eden sınıf.
+- PlayerState: Belirli oyuncunun skor, isim ve takım gibi replike durumunu taşır.
+- GameInstance: Uygulama açılışından kapanışına kadar yaşayan, level geçişinde kalıcı nesne.
+- Subsystem: Belirli engine/game instance/world/local player ömrüne bağlanan servis altyapısı.
+- Asset Registry: Projedeki asset metadata bilgisini tarayıp sorgulayan sistem.
+- Content Browser/Drawer: Asset'leri düzenleme, bulma, import ve oluşturma arayüzü.
+- Level/Map: Actor'ların ve dünya verisinin bulunduğu oynanabilir sahne asset'i.
+- World: Aktif level, Actor ve gameplay context'ini içeren çalışma ortamı.
+- Data Asset: Tasarım verisini koddan ayırmak için kullanılan UObject tabanlı asset.
+- Data Table: Genellikle USTRUCT satırlarını tablo biçiminde tutan veri asset'i.
+- Enhanced Input: Input Action ve Mapping Context ile bağlama duyarlı giriş sistemi.
+- Input Action: Jump, Move gibi anlamlı giriş eylemi asset'i.
+- Input Mapping Context: Tuş/eksenleri Input Action'lara bağlayan, öncelikli mapping paketi.
+- Delegate: Bir veya daha fazla fonksiyona olay bildiren çağrılabilir bağ mekanizması.
+- Interface: Farklı sınıfların ortak davranış sözleşmesini uygulamasını sağlar.
+- Gameplay Tag: Hiyerarşik, isimli gameplay etiketi; durum ve kategori tanımlamada kullanılır.
+- Soft reference: Asset'i hemen yüklemeden yol/kimlik üzerinden gösteren referans.
+- Hard reference: Referans verilen asset'in bağımlılık zincirine ve yüklemeye katılmasına yol açabilen doğrudan referans.
+- Garbage Collection: Erişilebilir olmayan UObject'ları otomatik temizleyen sistem.
+- RepNotify: Replike özellik değiştiğinde client'ta callback çalıştırma düzeni.
+- Authority: Network oyununda oyun durumunu belirleyen server yetkisi.
+- Reliable RPC: Teslim garantisi için kuyruklanabilen RPC; sık ve gereksiz kullanım bant genişliğini tıkar.
+- Net relevancy: Hangi Actor'ın hangi bağlantıya gönderilmesinin anlamlı olduğunu belirleyen filtreleme.
+- Cook: Asset'leri hedef platformun runtime biçimine hazırlama.
+- Package: Kod ve cooked content'i dağıtılabilir uygulama haline getirme.
+- Module: Unreal Build Tool tarafından derlenen kod birimi.
+- Plugin: Bir veya daha fazla module ve asset içerebilen etkinleştirilebilir paket.
+- Build.cs: Module bağımlılık ve derleme kurallarını tanımlayan C# dosyası.
+- Target.cs: Editor/Game/Server gibi build hedeflerini tanımlayan dosya.
+- Live Coding: Bazı C++ değişikliklerini editörü kapatmadan derleyip yükleme mekanizması; her yapısal değişiklikte güvenli değildir.
+- Unreal Insights: CPU, task, memory ve network gibi alanları analiz etmeye yarayan profiling sistemi.
+

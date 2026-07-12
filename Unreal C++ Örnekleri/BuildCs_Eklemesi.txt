@@ -1,0 +1,7 @@
+// Kendi ProjeAdi.Build.cs dosyandaki bağımlılık listesine ekle:
+
+PrivateDependencyModuleNames.AddRange(new string[]
+{
+    "EnhancedInput"
+});
+

@@ -1,0 +1,52 @@
+# 3B Modelleme Terimleri
+
+- Vertex: 3B uzaydaki nokta.
+- Edge: İki vertex arasındaki kenar.
+- Face/Polygon: Kenarların çevrelediği yüzey.
+- Triangle: GPU'nun temel yüzey primitive'i; polygonlar sonunda üçgenlere ayrılır.
+- Quad: Dört kenarlı polygon; düzenli modelleme ve deformation için kullanışlıdır.
+- N-gon: Dörtten fazla kenarlı polygon; düz yüzeyde yararlı olabilir, deformation ve triangulation sonucu kontrol edilmelidir.
+- Topology: Vertex/edge/face bağlantı düzeni.
+- Edge flow: Kenarların biçim ve deformasyonu takip edecek şekilde akışı.
+- Manifold: Yüzeyin fiziksel olarak tutarlı, kapalı hacim davranışı taşıması.
+- Non-manifold: Açık kenar, iç yüzey veya anormal bağlantı gibi sorunlu geometri.
+- Normal: Yüzeyin baktığı yön.
+- Smoothing: Yüzey normallerinin keskin veya yumuşak görünüm üretmesi.
+- Tangent: Normal mapping için yüzey üzerindeki yön tabanı.
+- Transform: Location, rotation ve scale.
+- Apply transforms: Model geometrisini koruyup object transform değerlerini temel duruma işleme.
+- Origin/pivot: Dönme, ölçek ve yerleştirme referans noktası.
+- Local/world axis: Nesne veya sahne koordinat ekseni.
+- Extrude: Seçili yüz/kenardan yeni geometri uzatma.
+- Inset: Yüz içinde kenarlara paralel daha küçük yüz oluşturma.
+- Bevel: Keskin kenarı birden çok yüzle yumuşatma.
+- Loop cut: Mesh boyunca halka biçimli yeni edge ekleme.
+- Subdivision: Yüzleri bölüp daha pürüzsüz ve yoğun geometri üretme.
+- Sculpting: Fırça benzeri araçlarla yüksek ayrıntılı şekillendirme.
+- Retopology: Yüksek yoğunluklu modeli temiz, animasyona uygun düşük yoğunluklu topolojiyle yeniden kurma.
+- UV map: 3B yüzeyi 2B texture düzlemine açma.
+- Seam: UV açılımında yüzeyin nereden kesileceğini belirleyen kenar.
+- Texel density: Dünya alanı başına düşen texture çözünürlüğü.
+- Texture atlas: Birden çok model/yüzey verisini tek texture'da toplama.
+- PBR: Fizik tabanlı render; base color, roughness, metallic ve normal gibi girdiler kullanır.
+- Roughness: Yansımanın keskinliğini/dağılımını belirleyen yüzey özelliği.
+- Metallic: Yüzeyin metal davranışını belirleyen maske/değer.
+- Normal map: Yüzey geometrisini artırmadan küçük yön ayrıntısı yanılsaması üretir.
+- Bake: Yüksek model veya hesaplamadan normal/AO gibi veriyi texture'a aktarma.
+- Armature/skeleton: Animasyon kemik hiyerarşisi.
+- Bone: Mesh deformasyonu veya bağlama noktası için iskelet elemanı.
+- Skinning: Mesh vertex'lerini kemiklere ağırlıklarla bağlama.
+- Weight paint: Hangi kemiğin hangi vertex'i ne kadar etkilediğini boyama.
+- Rig: Kemik, controller ve constraint'lerden oluşan animasyon kontrol sistemi.
+- Keyframe: Belirli zamanda kaydedilmiş özellik değeri.
+- Pose: İskeletin belirli andaki kemik dönüşleri.
+- IK: Uç hedefe göre eklem zincirini geriye doğru çözen animasyon yöntemi.
+- FK: Kemikleri hiyerarşi boyunca ileri yönde döndürerek poz verme.
+- Morph target/shape key: Vertex konumlarının alternatif şekli; yüz ifadesi gibi deformasyonlarda kullanılır.
+- LOD: Uzaklık arttıkça daha düşük geometri ayrıntısı kullanma.
+- Collision mesh: Fizik hesabı için render mesh'ten daha basit geometri.
+- Static mesh: Kemikle deforme olmayan model.
+- Skeletal mesh: İskelete bağlı, animasyonla deforme olan model.
+- FBX: Model, iskelet ve animasyon aktarımında kullanılan dosya formatı.
+- glTF: Gerçek zamanlı 3B içerik aktarımına yönelik açık format ailesi.
+

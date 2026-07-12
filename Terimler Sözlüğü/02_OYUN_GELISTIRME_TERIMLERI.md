@@ -1,0 +1,59 @@
+# Oyun Geliştirme Terimleri
+
+- AABB: Eksenlere hizalı kutu çarpışma hacmi; hızlı broad-phase testlerinde kullanılır.
+- Animation: Bir özelliğin zaman içinde değişmesi; karakter kemiği, materyal veya UI olabilir.
+- Animation Blueprint: Unreal'da karakter animasyon mantığını yöneten görsel sistem.
+- Asset: Model, texture, ses, animasyon, level veya Blueprint gibi proje varlığı.
+- Behavior Tree: AI kararlarını selector, sequence, task ve condition düzeninde modelleyen ağaç.
+- Billboard: Kameraya bakan düzlem; efekt, uzak nesne veya UI benzeri görsellerde kullanılır.
+- Bounding volume: Karmaşık geometrinin hızlı çarpışma/ görünürlük testi için basit hacmi.
+- Broad phase: Çarpışması mümkün çiftleri hızlı azaltan ilk fizik aşaması.
+- Camera: Dünyanın hangi konum, yön ve projeksiyonla görüntüleneceğini belirler.
+- Collider: Fizik/çarpışma hesabında kullanılan şekil.
+- Collision channel/layer: Hangi nesne türlerinin birbirini engelleyeceğini veya algılayacağını belirleyen sınıflandırma.
+- Component: Bir varlığa hareket, sağlık, render veya çarpışma gibi özellik ekleyen bileşen.
+- Culling: Görünmeyecek nesneleri çizimden çıkarma.
+- Delta time: Önceki frame'den beri geçen süre; hızı frame oranından bağımsız yapmakta kullanılır.
+- Draw call: CPU'nun GPU'ya bir çizim işi göndermesi; çok yüksek sayı performansı etkileyebilir.
+- ECS: Entity-Component-System; veri odaklı varlık/bileşen/sistem mimarisi.
+- Entity: Oyundaki kimliği olan varlık; motor mimarisine göre yalnız ID veya tam nesne olabilir.
+- Event: Bir şey gerçekleştiğinde abonelere haber veren mesaj.
+- Frame: Oyunun güncelleyip ekrana sunduğu tek görüntü çevrimi.
+- Frame rate/FPS: Saniyede üretilen frame sayısı.
+- Frustum: Kameranın görebildiği piramit/kesik piramit hacmi.
+- Game loop: Input, simulation/update ve render adımlarının sürekli tekrarlandığı ana döngü.
+- Gameplay: Oyuncunun kurallar, hedefler ve sistemlerle kurduğu etkileşim.
+- Hitbox/Hurtbox: Saldırının vurma ve karakterin hasar alma bölgelerini temsil eden hacimler.
+- HUD: Oyuncuya can, skor ve nişangâh gibi bilgileri gösteren ekran katmanı.
+- Input action: Zıpla, ateş et gibi donanım tuşundan bağımsız anlamlı oyuncu eylemi.
+- Interpolation: İki değer arasında yumuşak ara değer üretme.
+- Level: Oyun dünyasının sahne/harita bölümü.
+- Level of Detail/LOD: Uzaklığa göre daha düşük ayrıntılı model kullanma.
+- Material: Yüzeyin ışıkla nasıl etkileşip nasıl görüneceğini tanımlar.
+- Mesh: Vertex, edge ve face/triangle'lardan oluşan geometri.
+- NavMesh: AI'ın yürünebilir alanlarını temsil eden navigasyon ağı.
+- Narrow phase: Olası çiftler arasında ayrıntılı çarpışma hesabı.
+- Normal: Yüzeyin yönünü gösteren vektör; ışıklandırma ve shading için önemlidir.
+- Occlusion culling: Başka nesnelerin arkasında tamamen kapalı nesneleri çizmemek.
+- Pawn/Character: Oyuncu veya AI tarafından kontrol edilebilen dünya temsili; Unreal'da özel sınıflardır.
+- Physics tick/substep: Fizik simülasyonunun güncelleme adımı; sabit alt adımlar kararlılığı artırabilir.
+- Pivot/origin: Modelin taşıma, döndürme ve ölçekleme referans noktası.
+- Prefab/Blueprint class: Yeniden kullanılabilir, yapılandırılmış oyun nesnesi şablonu.
+- Quaternion: 3B dönüşleri gimbal lock olmadan temsil etmekte kullanılan matematiksel yapı.
+- Raycast/trace: Bir ışın veya şekil boyunca ilk çarpışmayı sorgulama.
+- Replication: Yetkili oyun durumunun ağdaki makineler arasında eşlenmesi.
+- RPC: Bir makineden diğerinde çalışması istenen ağ fonksiyonu çağrısı.
+- Shader: GPU'da vertex/pixel gibi grafik aşamalarında çalışan program.
+- Skeletal mesh: Kemik iskeletine bağlanmış, deforme olabilen model.
+- Socket: İskelet kemiği veya mesh üzerinde nesne bağlama noktası; ağ socket'iyle karıştırma.
+- Sprite: Genellikle 2B görüntü varlığı.
+- State machine: Bir sistemin durumlarını ve aralarındaki geçiş koşullarını tanımlar.
+- Static mesh: Kemikle deforme olmayan 3B geometri varlığı.
+- Texture: Yüzeye renk, normal, roughness gibi veri sağlayan görüntü.
+- Tick/update: Bir nesnenin frame veya belirli aralıklarla güncellenmesi.
+- Transform: Position/location, rotation ve scale birleşimi.
+- UV: 3B yüzey noktalarını 2B texture koordinatlarına eşleyen koordinatlar.
+- Vertex: Mesh geometrisinin konum ve ek özellikler taşıyan köşe noktası.
+- VFX: Parçacık, ışık, shader ve simülasyonla üretilen görsel efekt.
+- World space/local space: Koordinatın dünya kökenine mi yoksa nesnenin kendi eksenine mi göre olduğu.
+
