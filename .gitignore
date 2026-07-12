@@ -1,69 +1,70 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
+# C++ build çıktıları
+build/
+out/
+bin/
+obj/
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
+*.o
 *.a
 *.lib
-
-# Executables
+*.dll
 *.exe
-*.out
-*.app
+*.pdb
+*.ilk
+*.exp
+*.idb
 
-# Build directories
-build/
-Build/
-build-*/
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+CMakeSettings.json
 
-# CMake generated files
+# CMake
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
-install_manifest.txt
+CTestTestfile.cmake
 compile_commands.json
 
-# Temporary files
-*.tmp
+# Unreal Engine üretilen klasörleri
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.idea/
+*.opensdf
+*.sdf
+*.sln
+*.xcodeproj
+*.xcworkspace
+
+# Unreal paket/build çıktıları
+Build/Receipts/
+StagedBuilds/
+
+# Blender yedek/geçici dosyaları
+*.blend1
+*.blend2
+*.blend@
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Yerel örnek verileri
 *.log
-*.bak
-*.swp
+notlar.db
+notlar.db.tmp
+gorevler.txt
 
-# vcpkg
-vcpkg_installed/
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
 
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
